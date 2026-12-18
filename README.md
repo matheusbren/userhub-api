@@ -30,10 +30,11 @@ Este repositório contém:
 
 ### 1) Backend (API)
 
-Na pasta [crud-backend](crud-backend), inicie o servidor embutido do PHP:
+Na raiz do repositório, entre na pasta [crud-backend](crud-backend) e inicie o servidor embutido do PHP:
 
 ```bash
-php -S localhost:8000 -t /home/aluno32/projeto-crud/crud-backend/public
+cd crud-backend
+php -S localhost:8000 -t public
 ```
 
 Se a porta `8000` estiver ocupada, use outra (ex.: `8010`) e ajuste as URLs de teste/frontend.
